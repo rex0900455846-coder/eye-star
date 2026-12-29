@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>護眼星星</title>
+<style>
+body{width:320px;margin:0 auto;padding:12px;box-sizing:border-box;background:#101a3a;color:#fff;font-family:system-ui,sans-serif;text-align:center}
+h1{font-size:18px;margin:0 0 8px}
+#info{display:flex;justify-content:space-between;font-size:14px}
+#board{position:relative;height:260px;margin:8px 0;background:#1b2a5c;border-radius:12px;overflow:hidden}
+#star{position:absolute;left:126px;top:108px;width:44px;height:44px;border:0;background:none;color:#ffd84d;font-size:36px;cursor:pointer;padding:0;transition:left .35s,top .35s}
+#msg{min-height:40px;font-size:14px}
+#start{padding:8px 24px;border:0;border-radius:8px;background:#ffd84d;color:#101a3a;font-weight:700;cursor:pointer}
+#start:disabled{opacity:.4;cursor:default}
+</style>
+</head>
+<body>
+<h1>⭐ 護眼星星</h1>
+<div id="info"><span>分數 <b id="score">0</b></span><span>剩 <b id="time">20</b> 秒</span><span>最高 <b id="best">0</b></span></div>
+<div id="board"><button id="star" aria-label="星星">★</button></div>
+<p id="msg">按開始，用眼睛追著星星並點它！</p>
+<button id="start">開始</button>
+<script src="game.js"></script>
+</body>
+</html>
